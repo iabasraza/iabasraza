@@ -1,11 +1,11 @@
 <div align="center">
 
 <h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Abbas+Raza;AI+Automation+%26+Backend+Engineer;Agentic+AI+%E2%80%A2+RAG+%E2%80%A2+Full-Stack+Systems;think.+build.+repeat." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Abbas+Raza;Backend+%26+Systems+Engineer;Agentic+AI+%E2%80%A2+RAG+%E2%80%A2+Full-Stack+Systems;think.+build.+repeat." alt="Typing SVG" />
 </h1>
 
 <p>
-  <b>Systems, Backend & AI Engineer</b> · Final-year CS @ COMSATS University Islamabad<br/>
+  <b>Backend & Systems Engineer</b> · Final-year CS @ COMSATS University Islamabad<br/>
   Building <b>CrowdRaise</b> · Designing scalable backends, agentic AI workflows, and distributed systems
 </p>
 
@@ -40,7 +40,7 @@
 ```yaml
 name: Abbas Raza
 handle: iabasraza
-role: Systems, Backend & AI Engineer
+role: Backend & Systems Engineer
 location: Islamabad, Pakistan
 education: BS Computer Science — COMSATS University Islamabad (2023–2027)
 company: CrowdRaise
