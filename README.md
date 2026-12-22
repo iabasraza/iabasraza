@@ -1,97 +1,202 @@
-<!-- About myself -->
 <div align="center">
-  <h1>Hello World! I'm Abbas Raza</h1>
-</div>
 
-<div align="left">
-<img align="right" height="270" width="280" src="Images/coding-boy.gif"> <br>
+<h1>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Abbas+Raza;AI+Automation+%26+Backend+Engineer;Agentic+AI+%E2%80%A2+RAG+%E2%80%A2+Full-Stack+Systems;think.+build.+repeat." alt="Typing SVG" />
+</h1>
 
-I'm **Abbas Raza** an <b>AI Automation Engineer</b>, and a backend engineer for mobile apps. I am currently a <b>final year student at COMSATS University Islamabad</b> with <b>1 year of experience</b> building practical automation, backend systems, and intelligent applications.
-
-I enjoy working at the intersection of <b>AI automation</b>, <b>agentic AI</b>, <b>generative AI</b>, and <b>DevOps</b>. My goal is to build useful systems that reduce manual work, connect tools intelligently, and make technology feel more productive for real people.
-
-- Working with <b>agentic AI</b>, <b>AI automation workflows</b>, and modern backend systems.
-- Exploring <b>GenAI</b>, <b>DevOps</b>, emerging technologies, and open-source collaboration.
-- Open to collaborating on <b>open-source projects</b>, automation tools, AI-powered apps, and backend systems.
-- Ask me about <b>AI automation</b>, <b>backend development</b>, <b>app development</b>, emerging tech, books, and philosophy.
-- Fun fact: I enjoy my own company a lot, then comes books and running.
-
-</div>
-
-##
-
-<!-- Social Media Links -->
-<div align="left">
-<h3> <img src="Images/shakehand.gif" width="32"> <b>Let's Connect!</b></h3> <br>
-
-<a href="https://www.linkedin.com/in/abbasrazatxt/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="LinkedIn"/></a>
-<a href="https://github.com/abbasrazatxt"><img src="https://img.icons8.com/fluent/48/000000/github.png" alt="GitHub"/></a>
-<a href="https://medium.com/@abbasrazatxt"><img src="https://img.icons8.com/color/48/medium-logo--v1.png" alt="Medium"></a>
-
-</div>
-
-##
-
-<div align="left">
-
-<!-- Used Languages and tools -->
-<h3> <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20px"> Tools and Languages </h3>
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" title="Python" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" title="JavaScript" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" title="TypeScript" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" title="Node.js" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" title="Express.js" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" title="React" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="flutter" title="Flutter" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="firebase" title="Firebase" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" title="MongoDB" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" title="PostgreSQL" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" title="Docker" width="35"/>
-<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" title="Kubernetes" width="35"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" title="Git" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" title="GitHub" width="35"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" title="Linux" width="35"/>
+<p>
+  <b>AI Automation Engineer & Backend Developer</b> · Final-year CS @ COMSATS University Islamabad<br/>
+  Building <b>CrowdRaise</b> · Exploring Agentic AI, RAG pipelines, and production backend systems
 </p>
 
-<div align="left">
-<img src="https://readme-typing-svg.herokuapp.com?font=Open+Sans&color=0969da&width=700&lines=Building+AI+automation+systems+and+backend+apps..;Exploring+Agentic+AI%2C+GenAI%2C+and+DevOps..;Always+learning%2C+shipping%2C+and+thinking+deeply..">
-</div>
+<p>
+  <a href="https://iabbasraza.vercel.app"><img src="https://img.shields.io/badge/Portfolio-iabbasraza.vercel.app-3B82F6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abbasrazatxt/"><img src="https://img.shields.io/badge/LinkedIn-abbasrazatxt-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@abbasrazatxt"><img src="https://img.shields.io/badge/Medium-@abbasrazatxt-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <img src="https://komarev.com/ghpvc/?username=iabasraza&label=Views&color=3B82F6&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/iabasraza?label=Followers&style=flat-square&color=3B82F6" alt="Followers" />
+</p>
 
 </div>
 
-#
+---
 
-<div align="left">
+<div align="center">
 
-### Focus Areas
-
-- <b>AI Automation:</b> workflow automation, AI assistants, integrations, and intelligent task systems.
-- <b>Backend Development:</b> APIs, databases, server-side logic, and scalable application foundations.
-- <b>App Development:</b> practical applications with clean user flows and useful features.
-- <b>Agentic AI and GenAI:</b> exploring systems that can reason, use tools, and automate complex work.
-- <b>DevOps:</b> learning deployment, infrastructure, containers, and production-ready engineering practices.
-
-</div>
-
-#
-
-<div align="left">
-
-### Learning Mindset
-
-I like learning from emerging technologies, books, philosophy, and open-source communities. I believe the best engineers are not just tool users, but careful thinkers who can understand problems deeply and build simple, useful solutions.
+```text
+  _   _     _       _        _           _ _     _                                _
+ | |_| |__ (_)_ __ | | __   | |__  _   _(_) | __| |   _ __ ___ _ __   ___  __ _| |_
+ | __| '_ \| | '_ \| |/ /   | '_ \| | | | | |/ _` |  | '__/ _ \ '_ \ / _ \/ _` | __|
+ | |_| | | | | | | |   < _  | |_) | |_| | | | (_| |_ | | |  __/ |_) |  __/ (_| | |_ _
+  \__|_| |_|_|_| |_|_|\_(_) |_.__/ \__,_|_|_|\__,_(_)|_|  \___| .__/ \___|\__,_|\__(_)
+                                                              |_|
+```
 
 </div>
 
-#
+## About Me
 
-<div align="left">
+```yaml
+name: Abbas Raza
+handle: iabasraza
+role: AI Automation & Backend Engineer
+location: Islamabad, Pakistan
+education: BS Computer Science — COMSATS University Islamabad (Final Year)
+company: CrowdRaise
+stack:
+  languages: [Python, TypeScript, JavaScript, Dart]
+  backend:   [FastAPI, Django, Node.js, Express, WebSockets]
+  ai_ml:     [Agentic AI, RAG, ChromaDB, PyTorch, FaceNet, SVM, OpenAI API]
+  frontend:  [React, Vite, Tailwind CSS, Flutter]
+  data_ops:  [PostgreSQL, SQLite, Redis, MongoDB, Firebase, Docker, Kubernetes, GitHub Actions]
+interests:   [AI Automation, Agentic Systems, Backend Architecture, DevOps, Books, Philosophy, Running]
+motto:       "think. build. repeat."
+```
 
-Want to collaborate on <b>AI automation</b>, <b>backend systems</b>, <b>app development</b>, or <b>open-source projects</b>? Connect with me on <a href="https://www.linkedin.com/in/abbasrazatxt/">LinkedIn</a>.
+- Working at the intersection of **AI automation**, **agentic AI**, **RAG**, and **backend engineering** for web and mobile apps.
+- Currently building **CrowdRaise** and shipping practical end-to-end systems instead of toy demos.
+- Open to collaborating on **AI-powered apps**, **automation tools**, **backend systems**, and **open-source projects**.
+- Ask me about **AI automation**, **FastAPI / Django / Node backends**, **Flutter**, **RAG**, books, and philosophy.
+- Fun fact: I enjoy my own company a lot — then comes books and running.
 
-<!-- Profile view counter API -->
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abbasrazatxt&label=Profile%20views&color=0969da&style=flat" alt="Abbas Raza" /> </p>
+---
+
+## Currently Building
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🚀 **CrowdRaise** | AI-powered startup investment & contract-management platform with live deal rooms, AI pitch studio, PoC runtime, and ledger workflows | Django · FastAPI · React · WebSockets · Docker |
+| 🧠 **[Echo](https://github.com/iabasraza/Echo)** | Memory-grounded conversational AI recreating conversational style with local embeddings, ChromaDB RAG, and live memory separation | Python · FastAPI · ChromaDB · SQLite · React |
+| ✈️ **[HireFly.ai](https://github.com/iabasraza/HireFly.ai)** | AI-assisted recruitment & mock interview mobile app with Firebase Auth, live Firestore job streams, and local PDF CV parsing | Flutter · Dart · Firebase · Cloud Firestore |
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,dart&theme=dark" alt="Languages" />
+
+**Backend, AI & Mobile**
+
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express,react,vite,tailwind,flutter,pytorch&theme=dark" alt="Frameworks and AI" />
+
+**Databases & DevOps**
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,mongodb,firebase,docker,kubernetes,githubactions,linux,git&theme=dark" alt="Databases and DevOps" />
+
+</div>
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Echo</h3>
+      <p>Memory-grounded conversational AI that parses WhatsApp and undated transcripts, indexes them locally with ChromaDB embeddings, and answers with exact source citations, reviewable summaries, and configurable style profiles.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square"/>
+      <br/><br/>
+      <a href="https://github.com/iabasraza/Echo">View Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✈️ HireFly.ai</h3>
+      <p>AI-assisted recruitment and mock-interview app for applicants and recruiters. Includes Firebase Auth role routing, real-time Firestore job streams, local PDF CV parsing, and candidate scorecards.</p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+      <br/><br/>
+      <a href="https://github.com/iabasraza/HireFly.ai">View Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ FaceCall</h3>
+      <p>Real-time facial recognition attendance system built in Python using FaceNet (PyTorch) for high-accuracy face embeddings paired with a trained SVM classifier.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FaceNet_%2B_SVM-1F2937?style=flat-square"/>
+      <br/><br/>
+      <a href="https://github.com/iabasraza/FaceCall">View Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 TradeX</h3>
+      <p>Full-stack NYSE stock trading web application with a React frontend, FastAPI backend, and PostgreSQL persistence for portfolio and order workflows.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <br/><br/>
+      <a href="https://github.com/iabasraza/TradeX">View Project →</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects & experiments</b></summary>
+<br/>
+
+- **[boringportfolio](https://github.com/iabasraza/boringportfolio)** — Personal developer portfolio live at [iabbasraza.vercel.app](https://iabbasraza.vercel.app). *TypeScript*
+- **[learning-engineering](https://github.com/iabasraza/learning-engineering)** — *"Trying to become an engineer instead of a developer"* — engineering notes and implementations. *Python*
+- **[Boring-Weather-App](https://github.com/iabasraza/Boring-Weather-App)** — Single-page weather dashboard powered by the OpenWeather API. *HTML · CSS · JavaScript*
+- **[GPA-Calculator](https://github.com/iabasraza/GPA-Calculator)** — Lightweight university GPA calculator. *Python*
+
+</details>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="48%" src="https://streak-stats.demolab.com/?user=iabasraza&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iabasraza&theme=tokyo-night&hide_border=true&area=true&custom_title=Abbas%20Raza's%20Contribution%20Graph" width="98%" alt="Contribution Graph" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iabasraza&theme=tokyonight" width="32%" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iabasraza&theme=tokyonight" width="32%" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iabasraza&theme=tokyonight" width="32%" alt="GitHub stats" />
+
+</div>
+
+---
+
+## Life Update
+
+- [x] Birth
+- [x] Ship real AI & backend systems
+- [ ] Death
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+<a href="https://www.linkedin.com/in/abbasrazatxt/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/iabasraza">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://medium.com/@abbasrazatxt">
+  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+</a>
+<a href="https://iabbasraza.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+
+<br/><br/>
+
+`think. build. repeat.`
 
 </div>
