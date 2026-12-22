@@ -40,6 +40,8 @@ I design and build backend systems, data pipelines, and AI-enabled applications 
 **Backend**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=gin&logoColor=white)
+![Echo](https://img.shields.io/badge/Echo-00ADD8?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMi4yIiBmaWxsPSJ3aGl0ZSIvPjxwYXRoIGQ9Ik04LjUgOC41YTUgNSAwIDAwMCA3TTE1LjUgOC41YTUgNSAwIDAxMCA3TTUuNSA1LjVhOS4yIDkuMiAwIDAwMCAxM00xOC41IDUuNWE5LjIgOS4yIDAgMDEwIDEzIi8%2BPC9zdmc%2B&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
@@ -54,10 +56,10 @@ I design and build backend systems, data pipelines, and AI-enabled applications 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![Langfuse](https://img.shields.io/badge/Langfuse-111827?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-111827?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDQgNi41djExTDEyIDIybDgtNC41di0xMUwxMiAyem0wIDIuM2w1LjUgMy4xTDEyIDEwLjUgNi41IDcuNCAxMiA0LjN6TTYgOS4zbDUgMi44djcuMWwtNS0yLjhWOS4zem03IDkuOXYtNy4xbDUtMi44djcuMWwtNSAyLjh6Ii8%2BPC9zdmc%2B&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDZoMTh2M2gtM3YyYTUgNSAwIDAxLTUgNWgtMnYyaDR2M0g5di0zaDJ2LTJhNSA1IDAgMDEtNS01VjlIM1Y2em01IDN2MmEzIDMgMCAwMDMgM2gyYTMgMyAwIDAwMy0zVjlIOHoiLz48L3N2Zz4%3D&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjgiIGN5PSIxMiIgcj0iNSIgZmlsbC1vcGFjaXR5PSIwLjciLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjEyIiByPSI1IiBmaWxsLW9wYWNpdHk9IjAuNyIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjMiLz48L3N2Zz4%3D&logoColor=white)
 
 **Databases**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -66,11 +68,13 @@ I design and build backend systems, data pipelines, and AI-enabled applications 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-**Cloud, Infrastructure & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+**Infrastructure & Cloud**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjUgMTVoMTFhMy41IDMuNSAwIDAwLjYtNi45NUE1LjUgNS41IDAgMDA3LjQgNi42IDQgNCAwIDAwNi41IDE1em0xMi44IDIuMmMtMi4yIDEuNi01LjIgMi41LTguMSAyLjUtMy42IDAtNi45LTEuMy05LjMtMy41LS4yLS4yIDAtLjQuMi0uMyAyLjcgMS42IDYgMi41IDkuNCAyLjUgMi4zIDAgNC45LS41IDcuMi0xLjUuNC0uMi43LjIuNi4zeiIvPjwvc3ZnPg%3D%3D&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -90,7 +94,7 @@ I design and build backend systems, data pipelines, and AI-enabled applications 
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-iabasraza-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/iabasraza/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-iabasraza-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMTEwIDUgMi41IDIuNSAwIDAxMC01ek0zIDloNHYxMkgzVjl6bTcgMGgzLjh2MS43aC4xYy41LTEgMS44LTIgMy43LTIgNCAwIDQuNyAyLjYgNC43IDZWMjFoLTR2LTUuNWMwLTEuMyAwLTMtMS44LTNzLTIuMSAxLjQtMi4xIDIuOVYyMWgtNFY5eiIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://linkedin.com/in/iabasraza/)
 [![Gmail](https://img.shields.io/badge/Email-iabasraza%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iabasraza@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-iabbasraza.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white)](https://iabbasraza.vercel.app)
 [![Medium](https://img.shields.io/badge/Medium-@iabasraza-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@iabasraza/)
