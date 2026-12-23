@@ -1,9 +1,16 @@
-# Abbas Raza
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=180&section=header&text=Abbas%20Raza&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Systems%20Engineer%20%7C%20COO%20at%20CrowdRaize&descAlignY=62&descSize=18" width="100%" alt="Abbas Raza banner" />
+</div>
 
-**Backend & Systems Engineer · BS Computer Science, COMSATS University Islamabad (2023–2027) · COO at CrowdRaize**  
-Islamabad, Pakistan
+<p align="center">
+  <b>BS Computer Science, COMSATS University Islamabad (2023–2027)</b> · Islamabad, Pakistan<br/>
+  I design and build backend systems, data pipelines, and AI-enabled applications with a focus on clear system boundaries, reliability, and practical execution.
+</p>
 
-I design and build backend systems, data pipelines, and AI-enabled applications with a focus on clear system boundaries, reliability, and practical execution.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=iabasraza&label=Profile%20Views&color=1E3A8A&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/iabasraza?label=Followers&color=1E3A8A&style=flat-square" alt="Followers" />
+</p>
 
 ---
 
@@ -17,14 +24,87 @@ I design and build backend systems, data pipelines, and AI-enabled applications 
 
 ## Featured Work
 
-| Project | Summary | Stack |
-|---|---|---|
-| **[Echo](https://github.com/iabasraza/Echo)** | Memory-grounded conversational AI that parses WhatsApp and undated transcripts, indexes them locally with ChromaDB embeddings, and generates source-cited replies with separated live memory and configurable style profiles. | Python · FastAPI · ChromaDB · SQLite · React · TypeScript |
-| **[HireFly.ai](https://github.com/iabasraza/HireFly.ai)** | Recruitment and mock-interview mobile app for applicants and recruiters featuring Firebase Auth role routing, real-time Firestore job streams, local PDF CV parsing, and candidate scorecards. | Flutter · Dart · Firebase Auth · Cloud Firestore |
-| **[TradeX](https://github.com/iabasraza/TradeX)** | Full-stack NYSE stock trading web application with modular REST APIs for market data visualization, portfolio tracking, and trade execution. | Python · FastAPI · React · PostgreSQL |
-| **[FaceCall](https://github.com/iabasraza/FaceCall)** | Real-time facial recognition attendance system using FaceNet (PyTorch) embeddings paired with a trained SVM classifier for accurate identity matching. | Python · PyTorch · FaceNet · SVM |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CrowdRaize</h3>
+      <p>AI-assisted startup investment and contract-management platform with pitch analysis, investor matching, real-time negotiation rooms, and multi-agent workflows. Enrolled at <b>COMSATS SSBC (Batch 15)</b>.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <br/><br/>
+      <sub><b>Role:</b> COO &amp; Builder · Startup Venture</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Echo</h3>
+      <p>Memory-grounded conversational AI that parses WhatsApp and undated speaker-labelled transcripts, indexes them locally with ChromaDB embeddings, and answers with exact source citations, separated live memory, and configurable style profiles.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjgiIGN5PSIxMiIgcj0iNSIgZmlsbC1vcGFjaXR5PSIwLjciLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjEyIiByPSI1IiBmaWxsLW9wYWNpdHk9IjAuNyIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjMiLz48L3N2Zz4%3D&logoColor=white" alt="ChromaDB" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <br/><br/>
+      <a href="https://github.com/iabasraza/Echo">View Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>HireFly.ai</h3>
+      <p>Recruitment and mock-interview mobile application for applicants and recruiters featuring Firebase Auth role routing, real-time Firestore job streams, local PDF CV parsing, and candidate scorecards.</p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Cloud Firestore" />
+      <br/><br/>
+      <a href="https://github.com/iabasraza/HireFly.ai">View Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>TradeX</h3>
+      <p>Full-stack NYSE stock market trading platform with modular FastAPI REST APIs and a React dashboard for live market data visualization, user portfolio tracking, and trade execution backed by PostgreSQL.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <br/><br/>
+      <a href="https://github.com/iabasraza/TradeX">View Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>FaceCall</h3>
+      <p>Real-time facial recognition attendance system built in Python using FaceNet (PyTorch) for high-accuracy facial embeddings paired with a trained SVM classifier for identity matching.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/FaceNet-1F2937?style=flat-square" alt="FaceNet" />
+      <img src="https://img.shields.io/badge/SVM-1F2937?style=flat-square" alt="SVM" />
+      <br/><br/>
+      <a href="https://github.com/iabasraza/FaceCall">View Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>College Management System</h3>
+      <p>Contributed with <b>Enfirion Systems</b> on a management platform for Government City College Skardu alongside an Intelligent Campus Surveillance System proposal.</p>
+      <img src="https://img.shields.io/badge/Backend_Systems-1F2937?style=flat-square" alt="Backend Systems" />
+      <img src="https://img.shields.io/badge/System_Design-1E3A8A?style=flat-square" alt="System Design" />
+      <img src="https://img.shields.io/badge/Databases-0F766E?style=flat-square" alt="Databases" />
+      <br/><br/>
+      <sub><b>Org:</b> Enfirion Systems · Applied Engineering</sub>
+    </td>
+  </tr>
+</table>
 
-> **More repositories:** [boringportfolio](https://github.com/iabasraza/boringportfolio) (live at [iabbasraza.vercel.app](https://iabbasraza.vercel.app)) · [learning-engineering](https://github.com/iabasraza/learning-engineering) · [GPA-Calculator](https://github.com/iabasraza/GPA-Calculator)
+<details>
+<summary><b>More repositories</b></summary>
+<br/>
+
+- **[boringportfolio](https://github.com/iabasraza/boringportfolio)** — Personal developer portfolio live at [iabbasraza.vercel.app](https://iabbasraza.vercel.app). *TypeScript*
+- **[learning-engineering](https://github.com/iabasraza/learning-engineering)** — Engineering practice, fundamentals, and experiments. *Python*
+- **[GPA-Calculator](https://github.com/iabasraza/GPA-Calculator)** — Lightweight university GPA calculator. *Python*
+
+</details>
 
 ---
 
@@ -75,6 +155,8 @@ I design and build backend systems, data pipelines, and AI-enabled applications 
 **DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
