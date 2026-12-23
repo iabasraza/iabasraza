@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/header.svg" width="800" alt="Abbas Raza — Systems Engineer" />
+  <h1>Abbas Raza</h1>
+  <p>
+    <b>Backend &amp; Systems Engineer</b> · <b>COO at CrowdRaize</b>
+  </p>
 </div>
 
 <p align="center">
