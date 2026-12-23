@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=180&section=header&text=Abbas%20Raza&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Systems%20Engineer%20%7C%20COO%20at%20CrowdRaize&descAlignY=62&descSize=18" width="100%" alt="Abbas Raza banner" />
+  <img src="assets/header.svg" width="800" alt="Abbas Raza — Systems Engineer" />
 </div>
 
 <p align="center">
@@ -13,6 +13,10 @@
 </p>
 
 ---
+
+<div align="center">
+  <img src="assets/about.svg" width="800" alt="About Abbas Raza" />
+</div>
 
 ## Current Focus
 
@@ -181,3 +185,9 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-iabbasraza.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white)](https://iabbasraza.vercel.app)
 [![Medium](https://img.shields.io/badge/Medium-@iabasraza-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@iabasraza/)
 [![GitHub](https://img.shields.io/badge/GitHub-iabasraza-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/iabasraza)
+
+<br/>
+
+<div align="center">
+  <img src="assets/footer.svg" width="800" alt="Signoff — thanks for visiting" />
+</div>
