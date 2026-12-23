@@ -1,8 +1,5 @@
 <div align="center">
-  <h1>Abbas Raza</h1>
-  <p>
-    <b>Backend &amp; Systems Engineer</b> · <b>COO at CrowdRaize</b>
-  </p>
+  <img src="assets/about.svg" width="800" alt="About Abbas Raza" />
 </div>
 
 <p align="center">
@@ -16,10 +13,6 @@
 </p>
 
 ---
-
-<div align="center">
-  <img src="assets/about.svg" width="800" alt="About Abbas Raza" />
-</div>
 
 ## Current Focus
 
