@@ -57,29 +57,6 @@
 **Infrastructure, Cloud & DevOps**  
 <img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux, Git, GitHub Actions" />
 
-## Featured Work
-
-<div align="center">
-  <a href="https://github.com/iabasraza/CrowdRaize">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=iabasraza&repo=CrowdRaize&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="CrowdRaize" />
-  </a>
-  <a href="https://github.com/iabasraza/Memoir">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=iabasraza&repo=Memoir&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="Memoir" />
-  </a>
-  <a href="https://github.com/iabasraza/lucid">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=iabasraza&repo=lucid&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="lucid" />
-  </a>
-  <a href="https://github.com/iabasraza/shardkv">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=iabasraza&repo=shardkv&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="shardkv" />
-  </a>
-  <a href="https://github.com/iabasraza/HireFly.ai">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=iabasraza&repo=HireFly.ai&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="HireFly.ai" />
-  </a>
-  <a href="https://github.com/iabasraza/Echo">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=iabasraza&repo=Echo&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="Echo" />
-  </a>
-</div>
-
 <br/>
 
 <details>
