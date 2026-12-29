@@ -27,8 +27,8 @@
 ---
 
 - Deep in **Go distributed systems** right now — building DAG CI/CD runners and WAL-backed sharded KV engines from scratch
-- Building real systems in **Go · Rust · Python · TypeScript · Flutter · Next.js** — not tutorials, not toys
-- Ask me about **Distributed Systems · Backend Architecture · AI Agents · RAG · MCP · DevOps**
+- Building production systems in **Go · Rust · Python · TypeScript · Flutter · Next.js** — not tutorials
+- Ask me about **Distributed Systems · Scalable Backend Architecture · AI Agents · RAG · MCP · LLMOps**
 
 ---
 
@@ -125,7 +125,7 @@
 
 <div align="center">
 
-### Languages, Frontend & Mobile
+### Languages
 
 <img src="assets/stack/languages_frontend.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart, React, Next.js, Flutter" />
 
@@ -133,7 +133,7 @@
 
 ### Backend and AI Frameworks
 
-<img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, Node.js, Express, LangChain, LangGraph, RAG, MCP" />
+<img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, LangChain, LangGraph" />
 
 <br/>
 
@@ -162,8 +162,6 @@
 
 ## Highlights & Leadership
 - **CrowdRaize** — COO; enrolled in COMSATS Student Startup Business Centre (SSBC, Batch 15)
-- **Horquva LLC** — AI Engineering Intern (Remote, USA); modular AI integration services, risk-scoring modules, and distributed microservice dataflows
-- **Eynvision Labs** — Engineering Simulation (Cohort 1) & Product Engineer (FastAPI + Next.js, Pydantic/Zod contracts)
 - **IEEE CS CUI** — Ex Chairperson (SP26)
 - **Huawei ICT Competition 2026–27** — Cloud Track & Practice Competition
 - **Future Innovators Conference 2026 (FIC 2026)** — Project Exhibitor
