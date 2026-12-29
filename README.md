@@ -137,7 +137,7 @@
 
 ### Backend and AI Frameworks
 
-<img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, LangChain, LangGraph" />
+<img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, LangChain, LangGraph, Next.js, Flutter" />
 
 <br/>
 
