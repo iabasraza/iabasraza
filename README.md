@@ -117,6 +117,10 @@
 - **[boringportfolio](https://github.com/iabasraza/boringportfolio)** — Personal developer portfolio live at [iabbasraza.vercel.app](https://iabbasraza.vercel.app). *TypeScript*
 - **[Boring-Weather-App](https://github.com/iabasraza/Boring-Weather-App)** — Single-page weather dashboard powered by the OpenWeather API. *HTML · CSS*
 
+**Mobile Apps**
+- **[HireFly.ai](https://github.com/iabasraza/HireFly.ai)** — AI-assisted recruitment and mock-interview app with Firebase Auth, Firestore job streams, and local PDF CV parsing. *Flutter · Dart*
+- **[CashPilot](https://github.com/iabasraza/CashPilot)** — Flutter finance app for freelancers and small businesses showing real spendable money after GST, tax, and expenses. *Flutter · Dart*
+
 </details>
 
 ---
@@ -127,7 +131,7 @@
 
 ### Languages
 
-<img src="assets/stack/languages_frontend.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart, React, Next.js, Flutter" />
+<img src="assets/stack/languages_frontend.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart, React" />
 
 <br/>
 
