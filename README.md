@@ -42,20 +42,28 @@
 **Languages**  
 <img src="assets/stack/languages.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart" />
 
-**Backend Frameworks**  
-<img src="assets/stack/backend.svg" height="70" alt="FastAPI, Django, Gin, Echo, Node.js, Express, Pydantic" />
+<table>
+  <tr>
+    <td valign="top">
+      <b>Backend Frameworks</b><br/><br/>
+      <img src="assets/stack/backend.svg" height="58" alt="FastAPI, Django, Gin, Echo, Node.js, Express, Pydantic" />
+    </td>
+    <td valign="top">
+      <b>Frontend &amp; Mobile</b><br/><br/>
+      <img src="assets/stack/frontend.svg" height="58" alt="React, Next.js, Flutter" />
+    </td>
+    <td valign="top">
+      <b>AI Frameworks</b><br/><br/>
+      <img src="assets/stack/ai_frameworks.svg" height="58" alt="LangChain, LangGraph, Langfuse, LangSmith, RAG, MCP" />
+    </td>
+  </tr>
+</table>
 
-**Frontend & Mobile**  
-<img src="assets/stack/frontend.svg" height="70" alt="React, Next.js, Flutter" />
+**Databases & Tools**  
+<img src="assets/stack/databases_tools.svg" height="70" alt="PostgreSQL, MongoDB, Redis, SQLite, Firebase, ChromaDB, Git, GitHub Actions" />
 
-**AI & ML Frameworks**  
-<img src="assets/stack/ai_ml.svg" height="70" alt="LangChain, LangGraph, Langfuse, LangSmith, ChromaDB" />
-
-**Databases**  
-<img src="assets/stack/databases.svg" height="70" alt="PostgreSQL, MongoDB, Redis, SQLite, Firebase" />
-
-**Infrastructure, Cloud & DevOps**  
-<img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux, Git, GitHub Actions" />
+**Infra & DevOps**  
+<img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux" />
 
 <br/>
 
