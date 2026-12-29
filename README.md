@@ -131,25 +131,25 @@
 
 ### Languages
 
-<img src="assets/stack/languages_frontend.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart, React" />
+<img src="assets/stack/languages_frontend.svg?v=2" height="70" alt="Go, Rust, Python, TypeScript, Dart, React" />
 
 <br/>
 
 ### Backend and AI Frameworks
 
-<img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, LangChain, LangGraph, Next.js, Flutter" />
+<img src="assets/stack/backend_ai.svg?v=2" height="70" alt="FastAPI, Django, Gin, Echo, LangChain, LangGraph, Next.js, Flutter" />
 
 <br/>
 
 ### Databases & Tools
 
-<img src="assets/stack/databases_tools.svg" height="70" alt="PostgreSQL, MongoDB, Redis, SQLite, Firebase, ChromaDB, Git, GitHub Actions" />
+<img src="assets/stack/databases_tools.svg?v=2" height="70" alt="PostgreSQL, MongoDB, Redis, SQLite, Firebase, ChromaDB, Git, GitHub Actions" />
 
 <br/>
 
 ### Infra & DevOps
 
-<img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux" />
+<img src="assets/stack/infra_devops.svg?v=2" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux" />
 
 </div>
 
