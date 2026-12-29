@@ -39,30 +39,20 @@
 
 ## Languages and Tools
 
-**Languages**  
-<img src="assets/stack/languages.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart" />
+### Languages, Frontend & Mobile
 
-<table>
-  <tr>
-    <td valign="top">
-      <b>Backend Frameworks</b><br/><br/>
-      <img src="assets/stack/backend.svg" height="58" alt="FastAPI, Django, Gin, Echo, Node.js, Express, Pydantic" />
-    </td>
-    <td valign="top">
-      <b>Frontend &amp; Mobile</b><br/><br/>
-      <img src="assets/stack/frontend.svg" height="58" alt="React, Next.js, Flutter" />
-    </td>
-    <td valign="top">
-      <b>AI Frameworks</b><br/><br/>
-      <img src="assets/stack/ai_frameworks.svg" height="58" alt="LangChain, LangGraph, Langfuse, LangSmith, RAG, MCP" />
-    </td>
-  </tr>
-</table>
+<img src="assets/stack/languages_frontend.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart, React, Next.js, Flutter" />
 
-**Databases & Tools**  
+### Backend and AI Frameworks
+
+<img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, Node.js, Express, LangChain, LangGraph, RAG, MCP" />
+
+### Databases & Tools
+
 <img src="assets/stack/databases_tools.svg" height="70" alt="PostgreSQL, MongoDB, Redis, SQLite, Firebase, ChromaDB, Git, GitHub Actions" />
 
-**Infra & DevOps**  
+### Infra & DevOps
+
 <img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux" />
 
 <br/>
