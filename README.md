@@ -24,19 +24,6 @@
 
 </sub>
 
-- How to reach me **iabasraza@gmail.com**
-
-- Connect with me on LinkedIn [@iabasraza](https://linkedin.com/in/iabasraza/)
-
-- Follow me on Medium if you read tech articles [@iabasraza](https://medium.com/@iabasraza/)
-
-## Life Update
-- [x] Birth
-- [ ] Graduate
-- [ ] Build Products
-- [ ] Own a Farm
-- [ ] Die
-
 ## Languages and Tools
 
 ### Languages, Frontend & Mobile
@@ -55,26 +42,12 @@
 
 <img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux" />
 
-<br/>
-
-<details>
-<summary><b>More Repositories</b></summary>
-<br/>
-
-**AI & Agents**
-- **[FaceCall](https://github.com/iabasraza/FaceCall)** — Real-time facial recognition attendance system using FaceNet (PyTorch) embeddings and an SVM classifier. *Python*
-- **[hazeljs](https://github.com/iabasraza/hazeljs)** — Durable TypeScript agent runtime for Node backends. *TypeScript*
-
-**Backend & Systems**
-- **[learning-engineering](https://github.com/iabasraza/learning-engineering)** — Systems engineering fundamentals, notes, and implementations. *Python*
-- **[GPA-Calculator](https://github.com/iabasraza/GPA-Calculator)** — Lightweight university GPA calculator. *Python*
-
-**Full-Stack & Web**
-- **[TradeX](https://github.com/iabasraza/TradeX)** — Full-stack NYSE stock market trading platform with FastAPI, React, and PostgreSQL. *Python · React · PostgreSQL*
-- **[boringportfolio](https://github.com/iabasraza/boringportfolio)** — Personal developer portfolio live at [iabbasraza.vercel.app](https://iabbasraza.vercel.app). *TypeScript*
-- **[Boring-Weather-App](https://github.com/iabasraza/Boring-Weather-App)** — Single-page weather dashboard powered by the OpenWeather API. *HTML · CSS*
-
-</details>
+## Life Update
+- [x] Birth
+- [x] Get a Degree
+- [x] Build Products
+- [ ] Own a Farm
+- [ ] Die
 
 ## Highlights & Leadership
 - **CrowdRaize** — COO; enrolled in COMSATS Student Startup Business Centre (SSBC, Batch 15)
@@ -96,6 +69,9 @@
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=iabasraza&label=Profile%20views&color=0e75b6&style=flat" alt="iabasraza" />
+  <a href="https://rankistan.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fiabasraza&style=flat" alt="Rankistan rank badge" /></a>
 </p>
 
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fiabasraza&style=flat)](https://rankistan.dev)
+- How to reach me [iabasraza@gmail.com](mailto:iabasraza@gmail.com)
+- Connect with me on LinkedIn [@iabasraza](https://linkedin.com/in/iabasraza/)
+- Follow me on Medium if you read tech articles [@iabasraza](https://medium.com/@iabasraza/)
