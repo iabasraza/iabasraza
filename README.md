@@ -24,23 +24,33 @@
 
 </sub>
 
-## Languages and Tools
+## Tech Stack
+
+<div align="center">
 
 ### Languages, Frontend & Mobile
 
 <img src="assets/stack/languages_frontend.svg" height="70" alt="Go, Rust, Python, TypeScript, Dart, React, Next.js, Flutter" />
 
+<br/>
+
 ### Backend and AI Frameworks
 
 <img src="assets/stack/backend_ai.svg" height="70" alt="FastAPI, Django, Gin, Echo, Node.js, Express, LangChain, LangGraph, RAG, MCP" />
+
+<br/>
 
 ### Databases & Tools
 
 <img src="assets/stack/databases_tools.svg" height="70" alt="PostgreSQL, MongoDB, Redis, SQLite, Firebase, ChromaDB, Git, GitHub Actions" />
 
+<br/>
+
 ### Infra & DevOps
 
 <img src="assets/stack/infra_devops.svg" height="70" alt="Docker, Kubernetes, Terraform, Prometheus, Grafana, Kafka, AWS, Linux" />
+
+</div>
 
 ## Life Update
 - [x] Birth
