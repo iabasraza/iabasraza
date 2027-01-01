@@ -193,4 +193,4 @@
 
 ## Honorable Mention
 
-This profile is inspired by **[Muhammad Ahmad](https://github.com/ahmadexe)** — a builder whose craft, taste, and quiet consistency set the bar higher for everyone around him. Check out his work on GitHub: [github.com/ahmadexe](https://github.com/ahmadexe).
+This profile is inspired by [Muhammad Ahmad](https://github.com/ahmadexe) — a mentor whose work, skill, and achievements set the bar higher for me and everyone around him.
