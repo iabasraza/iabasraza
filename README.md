@@ -3,7 +3,7 @@
 <h3 align="center">“Fate’s been written, so I’ve decided to rewrite the code.”</h3>
 
 <p align="center">
-  <b>Portfolio:</b> <a href="https://iabbasraza.vercel.app">iabbasraza.vercel.app</a>
+  <b>Portfolio:</b> <a href="https://iabasraza.vercel.app">iabbasraza.vercel.app</a>
 </p>
 
 <div align="center">
